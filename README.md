@@ -1,32 +1,63 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/main/assets/portrait.svg" width="100%" alt="ASCII portrait of Orhan Doğan Kaplan with contribution stats" />
+</p>
 
-<a href="https://github.com/orhandogankaplan"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Orhan+Do%C4%9Fan+Kaplan+%F0%9F%91%8B;IT+Systems+%26+Technologies+student;Building+Python+%26+automation+tools;Currently+learning+Linux+%26+networking+%F0%9F%90%A7" alt="Typing SVG" /></a>
+<p align="center">
+  <a href="https://github.com/orhandogankaplan">github</a> ·
+  <a href="https://instagram.com/orhandogankaplan">instagram</a> ·
+  <a href="https://dev.to/orhandogankaplan">dev.to</a> ·
+  <a href="mailto:kaplanorhandogan@gmail.com">email</a>
+</p>
 
-### `orhan@github ~ $ ./contributions.sh`
+### about
 
-<img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last year" />
+---
 
-### `orhan@github ~ $ whoami`
+> IT Systems & Technologies student.
+> Python, automation, small Windows tools. Learning Linux and networking.
 
-<img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/main/assets/whoami.svg" width="100%" alt="whoami — Orhan Doğan Kaplan" />
+I build small tools for problems I hit on my own computer, then polish them until other people can use them too. Right now that's [ProcWatch](https://github.com/orhandogankaplan/ProcWatch), a process monitor with safe, standard-user controls, and [NeatFlow](https://github.com/orhandogankaplan/NeatFlow), which keeps the Downloads folder clean.
 
-<img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/activity.svg" width="100%" alt="Contributions by month, including current and longest streak" />
+### stack
 
-### `orhan@github ~ $ ./links.sh`
+---
 
-<a href="mailto:kaplanorhandogan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://instagram.com/orhandogankaplan"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://dev.to/orhandogankaplan"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" /></a>
-<a href="https://github.com/orhandogankaplan?tab=repositories"><img src="https://img.shields.io/badge/Projects-238636?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+`python` `javascript` `html` `css` `powershell` `bash` `sqlite` `git` `linux` `windows`
 
-<img src="https://komarev.com/ghpvc/?username=orhandogankaplan&label=PROFILE+VIEWS&color=39d353&style=flat-square" alt="Profile views" />
+### projects
 
-### `orhan@github ~ $ ls ./projects`
+---
 
-<a href="https://github.com/orhandogankaplan/CursorForge"><img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/repo-cursorforge.svg" width="33.333%" alt="CursorForge — Windows cursor customizer" /></a><a href="https://github.com/orhandogankaplan/ProcWatch"><img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/repo-procwatch.svg" width="33.333%" alt="ProcWatch — safe process monitor" /></a><a href="https://github.com/orhandogankaplan/NeatFlow"><img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/repo-neatflow.svg" width="33.333%" alt="NeatFlow — Downloads organizer" /></a>
+**[procwatch](https://github.com/orhandogankaplan/ProcWatch)** · `python`  
+A cross-platform process monitor and resource optimizer with safe, standard-user controls.
 
-### `orhan@github ~ $ cat toolbox.txt`
+**[neatflow](https://github.com/orhandogankaplan/NeatFlow)** · `python`  
+A Windows desktop app that organizes Downloads and cleans up old installers, with notifications.
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,html,css,powershell,bash,linux,windows,git,github,vscode&theme=dark" alt="Toolbox" /></a>
+**[night-constellation](https://github.com/orhandogankaplan/night-constellation)** · `javascript`  
+A music-reactive constellation screensaver and live wallpaper for Windows.
 
-</div>
+**[price-drop-tracker](https://github.com/orhandogankaplan/price-drop-tracker)** · `python` `sqlite`  
+Tracks product and crypto prices, stores price history in SQLite, sends Telegram or Discord alerts.
+
+**[cursorforge](https://github.com/orhandogankaplan/CursorForge)** · `python`  
+A Windows cursor customizer.
+
+### stats
+
+---
+
+```text
+public repos   11          stars        8
+active days    13          best week   56
+
+python      ████████████████░░░░░░░░   6 repos
+javascript  █████░░░░░░░░░░░░░░░░░░░   2 repos
+css         ███░░░░░░░░░░░░░░░░░░░░░   1 repo
+```
+
+### about this page
+
+---
+
+Every graphic here is a plain SVG committed to this repo, not an embed from a third-party server. The portrait is my profile photo pushed through a character ramp, and the numbers under it are a snapshot of my contribution calendar from December 2026.
