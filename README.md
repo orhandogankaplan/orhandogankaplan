@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/main/assets/portrait.svg" width="100%" alt="ASCII portrait of Orhan Doğan Kaplan with contribution stats" />
+  <img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/main/assets/portrait.svg?v=2" width="100%" alt="ASCII portrait of Orhan Doğan Kaplan with contribution stats" />
 </p>
 
 <p align="center">
