@@ -1,5 +1,6 @@
 <div align="center">
 <a href="https://github.com/orhandogankaplan"><img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/hero.svg" width="100%" alt="Orhan Doğan Kaplan — IT Systems and Technologies student building Python and automation projects" /></a><br>
+<a href="https://github.com/orhandogankaplan"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Merhaba%2C+ben+Orhan+Do%C4%9Fan+Kaplan+%F0%9F%91%8B;Bili%C5%9Fim+Sistemleri+ve+Teknolojileri+%C3%B6%C4%9Frencisi;Python+%26+Otomasyon+projeleri+geli%C5%9Ftiriyorum;%C5%9Eu+an+Linux+ve+a%C4%9F+%C3%B6%C4%9Freniyorum+%F0%9F%90%A7" alt="Typing SVG" /></a><br>
 <img src="https://komarev.com/ghpvc/?username=orhandogankaplan&amp;label=PROFILE+VIEWS&amp;color=39d353&amp;style=flat-square" alt="GitHub profile view counter" />&nbsp;<sub>Counts page hits, not unique visitors.</sub><br>
 <img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/heatmap.svg" width="100%" alt="GitHub contribution heatmap for the last year" /><br>
 <img src="https://raw.githubusercontent.com/orhandogankaplan/orhandogankaplan/output/cards/activity.svg" width="100%" alt="Contributions by month, including current and longest streak" /><br>
