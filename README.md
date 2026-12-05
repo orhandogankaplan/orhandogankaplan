@@ -51,9 +51,9 @@ A Windows cursor customizer.
 public repos   11          stars        8
 active days    13          best week   56
 
-python      ████████████████░░░░░░░░   6 repos
-javascript  █████░░░░░░░░░░░░░░░░░░░   2 repos
-css         ███░░░░░░░░░░░░░░░░░░░░░   1 repo
+python      ████████████████········   6 repos
+javascript  █████···················   2 repos
+css         ███·····················   1 repo
 ```
 
 ### about this page
