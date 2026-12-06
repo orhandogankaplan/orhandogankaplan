@@ -16,7 +16,7 @@
 > IT Systems & Technologies student.
 > Python, automation, small Windows tools. Learning Linux and networking.
 
-I build small tools for problems I hit on my own computer, then polish them until other people can use them too. Right now that's [ProcWatch](https://github.com/orhandogankaplan/ProcWatch), a process monitor with safe, standard-user controls, and [NeatFlow](https://github.com/orhandogankaplan/NeatFlow), which keeps the Downloads folder clean.
+I build small tools for problems I hit on my own computer, then polish them until other people can use them too. Right now that's [ClipVault](https://github.com/orhandogankaplan/clipvault), a clipboard history for Windows that can even search the text inside screenshots, plus [ProcWatch](https://github.com/orhandogankaplan/ProcWatch), a process monitor with safe, standard-user controls, and [NeatFlow](https://github.com/orhandogankaplan/NeatFlow), which keeps the Downloads folder clean.
 
 ### stack
 
@@ -27,6 +27,9 @@ I build small tools for problems I hit on my own computer, then polish them unti
 ### projects
 
 ---
+
+**[clipvault](https://github.com/orhandogankaplan/clipvault)** · `python` `pyside6` `sqlite`  
+A searchable clipboard history for Windows: finds text inside screenshots, grabs text from the screen, snippets, phone link, English and Turkish.
 
 **[procwatch](https://github.com/orhandogankaplan/ProcWatch)** · `python`  
 A cross-platform process monitor and resource optimizer with safe, standard-user controls.
@@ -48,7 +51,7 @@ A Windows cursor customizer.
 ---
 
 ```text
-public repos   11          stars        8
+public repos   12          stars        8
 active days    13          best week   56
 
 python      ████████████████········   6 repos
