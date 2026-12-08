@@ -16,7 +16,7 @@
 > IT Systems & Technologies student.
 > Python, automation, small Windows tools. Learning Linux and networking.
 
-I build small tools for problems I hit on my own computer, then polish them until other people can use them too. Right now that's [ClipVault](https://github.com/orhandogankaplan/clipvault), a clipboard history for Windows that can even search the text inside screenshots, plus [ProcWatch](https://github.com/orhandogankaplan/ProcWatch), a process monitor with safe, standard-user controls, and [NeatFlow](https://github.com/orhandogankaplan/NeatFlow), which keeps the Downloads folder clean.
+I build small tools for problems I hit on my own computer, then polish them until other people can use them too. Right now that's [Bridgely](https://github.com/orhandogankaplan/Bridgely), which turns a phone into a remote, touchpad and shortcut deck for the PC, [ClipVault](https://github.com/orhandogankaplan/clipvault), a clipboard history for Windows that can even search the text inside screenshots, plus [ProcWatch](https://github.com/orhandogankaplan/ProcWatch), a process monitor with safe, standard-user controls, and [NeatFlow](https://github.com/orhandogankaplan/NeatFlow), which keeps the Downloads folder clean.
 
 ### stack
 
@@ -27,6 +27,9 @@ I build small tools for problems I hit on my own computer, then polish them unti
 ### projects
 
 ---
+
+**[bridgely](https://github.com/orhandogankaplan/Bridgely)** · `python` `pyside6` `javascript`  
+Your phone as the PC's remote: files, clipboard, touchpad and keyboard, Stream Deck-style shortcut keys, now playing and volume mixer, live screen with touch control, power. No app to install, English and Turkish.
 
 **[clipvault](https://github.com/orhandogankaplan/clipvault)** · `python` `pyside6` `sqlite`  
 A searchable clipboard history for Windows: finds text inside screenshots, grabs text from the screen, snippets, phone link, English and Turkish.
